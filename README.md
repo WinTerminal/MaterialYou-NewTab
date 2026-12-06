@@ -305,7 +305,7 @@ Microsoft Edge Add-ons has **free** publisher registration (unlike the Chrome We
     ```
     Material You NewTab transforms your browser's new tab page into a clean, customizable Material You-inspired dashboard. It includes a clock and date, a personalized greeting, and live local weather with automatic city-name localization. The interface follows your browser language automatically, with an optional manual language selector covering 21 languages.
 
-    Search the web with Google, DuckDuckGo, Bing, Brave, or YouTube, with autocomplete suggestions and voice search. Weather data uses multiple providers with automatic, region-aware selection: free Open-Meteo (no API key needed) or WeatherAPI when you supply your own key, with automatic fallback if a provider fails.
+    Search the web with several built-in search providers (including Google, DuckDuckGo, Bing, and YouTube), with autocomplete suggestions and voice search. Weather data uses multiple providers with automatic, region-aware selection: a free no-key service or a weather API when you supply your own key, with automatic fallback if a provider fails.
 
     Personalize your new tab with 12 color themes, a dark mode, a custom color picker, random or uploaded wallpapers, adaptive shortcut icons, and a fully customizable greeting. Manage shortcuts, view bookmarks in a sidebar, access AI tools and Google apps, and keep track of tasks with a built-in to-do list with pinning. Backup and restore your settings at any time.
 
