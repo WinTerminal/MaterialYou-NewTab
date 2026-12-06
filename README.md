@@ -295,7 +295,7 @@ Microsoft Edge Add-ons has **free** publisher registration (unlike the Chrome We
 - **Store assets** (in `store-assets/` in this repo):
   - `icon-128.png` — 128×128 icon
   - `edge-promotional-440x280.png` — small promotional tile (440×280, required)
-  - `edge-promotional-920x680.png` — large promotional tile (optional)
+  - `edge-promotional-1400x560.png` — large promotional tile (optional, 1400×560)
   - `screenshot-main-1280x800.png` — main screenshot
   - `screenshot-settings-1280x800.png` — settings screenshot
 - **Listing text** (suggested):
