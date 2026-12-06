@@ -302,6 +302,6 @@ Microsoft Edge Add-ons has **free** publisher registration (unlike the Chrome We
   - *Name*: Material You NewTab
   - *Summary*: A Material You-inspired new tab page with themes, weather, search, shortcuts, bookmarks, and a to-do list.
   - *Description*: mention automatic browser-language detection, multi-provider weather (Open-Meteo / WeatherAPI) with region-aware selection, customizable themes including dark mode, voice search, and local wallpaper upload. Note that all data is stored locally in the browser.
-- **Category**: Productivity / New Tab.
+- **Category** (required): pick the closest match from the dropdown in Partner Center — **Productivity** is the best fit for this extension. Microsoft does not publish the full list of category values in its docs; use whatever the **Properties** page dropdown offers.
 - **Privacy policy URL**: https://winterminal.github.io/MaterialYou-NewTab/privacy-policy.html
 - After approval, replace the Edge button URL in the Download section above with the real listing URL.
