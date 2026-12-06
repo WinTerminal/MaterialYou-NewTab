@@ -68,7 +68,8 @@
         <h2>Introduction</h2>
         <p>"Material You NewTab" is an open-source extension designed to enhance the appearance of your browser’s
             default home page and new tab. This extension was originally created as a personal project using HTML, CSS,
-            and JavaScript. Due to positive feedback, it was later made available on Firefox and Chrome stores.</p>
+            and JavaScript. Due to positive feedback, it was later made available on Firefox and Chrome stores. This
+            fork is distributed independently via GitHub Releases and the Microsoft Edge Add-ons store.</p>
 
         <h2>Community Contributions</h2>
         <p>Since its release, many talented developers have contributed to improving the extension through GitHub. These
@@ -76,9 +77,18 @@
             carefully reviewed, tested, and verified to ensure it meets our standards before merging.</p>
 
         <h2>Data Collection and Permissions</h2>
-        <p>This extension does not require any permissions and does not collect, store, or share any user data. Our team
-            has no intention to track or collect any personal information; this is a project focused solely on providing
-            a better browsing experience.</p>
+        <p>Your preferences (theme, greeting text, language, wallpaper, shortcuts, to-do items, search engine, and
+            weather settings) are stored <strong>locally in your browser</strong> using localStorage. They are never
+            uploaded to us. There is no account, login, analytics, or advertising tracking in this extension.</p>
+
+        <p>To display weather, the extension sends the selected or automatically derived location (a city name,
+            approximate region, or GPS coordinates if you enable "Use GPS") to WeatherAPI and/or Open-Meteo, and uses
+            ipinfo.io to estimate your region and BigDataCloud to localize the city name. Search suggestions are
+            requested from your chosen search engine (Google, DuckDuckGo, or Brave) using only the text you type. These
+            requests go directly to those providers and are governed by their own privacy policies.</p>
+
+        <p>The optional <strong>bookmarks</strong> permission, if you grant it, is used only to display and manage your
+            bookmarks in the extension's sidebar. Bookmark data stays in your browser and is never transmitted.</p>
 
         <h3>About Voice Search and Microphone Permission</h3>
         <p>The extension uses the Web Speech API for voice search. When you click the microphone icon, the browser will
