@@ -31,6 +31,33 @@ const translations = {
     np: np, // Nepali
 };
 
+// Map browser (BCP 47) primary language tags to this extension's locale codes
+const browserLanguageMap = {
+    id: 'idn', // Indonesian
+    ne: 'np',  // Nepali
+};
+
+// Detect the best-supported language from the browser's language preferences.
+// Falls back to English when no supported language is found.
+function detectBrowserLanguage() {
+    const preferences = (navigator.languages && navigator.languages.length)
+        ? navigator.languages
+        : [navigator.language].filter(Boolean);
+
+    for (const preference of preferences) {
+        const primary = preference.toLowerCase().split('-')[0];
+        const code = browserLanguageMap[primary] || primary;
+        if (translations[code]) return code;
+    }
+    return 'en';
+}
+
+// Weather-code translations for every language, exposed to the weather provider.
+// Keys are WMO codes; consumers fall back to English when a key is missing.
+const currentWeatherCodes = Object.fromEntries(
+    Object.entries(translations).map(([code, dict]) => [code, dict.weatherCodes || {}])
+);
+
 // Define the width of the menu container for each language
 const menuWidths = {
     en: '400px',
@@ -130,7 +157,6 @@ function applyLanguage(lang) {
         'hideWeatherBoxInfo',
         'LearnMoreButton',
         'saveAPI',
-        'conditionText',
         'enterBtn',
         'searchWithHint',
         'ai_tools',
@@ -264,17 +290,29 @@ function applyLanguage(lang) {
 
 // Detect language from navigator.language
 document.getElementById('languageSelector').addEventListener('change', (event) => {
-    applyLanguage(event.target.value);
+    const value = event.target.value;
+    if (value === 'auto') {
+        // Remember that the user wants automatic detection
+        localStorage.setItem('languageAuto', 'true');
+        applyLanguage(detectBrowserLanguage());
+    } else {
+        // An explicit choice disables auto detection
+        localStorage.removeItem('languageAuto');
+        applyLanguage(value);
+    }
     location.reload();
 });
 
 // Function to apply the language when the page loads
 window.onload = function () {
-    const savedLanguage = getLanguageStatus('selectedLanguage') || 'en'; // Default language is English
-    if (savedLanguage) {
-        document.getElementById("languageSelector").value = savedLanguage;
-    }
-    applyLanguage(savedLanguage);
+    const savedLanguage = getLanguageStatus('selectedLanguage');
+    // On first run or in auto mode, follow the browser's language;
+    // explicit user choices are kept.
+    const auto = localStorage.getItem('languageAuto') === 'true' || !savedLanguage;
+    if (auto) localStorage.setItem('languageAuto', 'true');
+    const language = auto ? detectBrowserLanguage() : savedLanguage;
+    document.getElementById("languageSelector").value = auto ? 'auto' : savedLanguage;
+    applyLanguage(language);
 };
 
 // Function to save the language status in localStorage

@@ -49,8 +49,8 @@ function createTodoItemDOM(id, title, status, pinned) {
     let li = document.createElement("li");
     li.innerHTML = sanitizeInput(title); // Sanitize before rendering in DOM
     const removebtn = document.createElement("span"); // Create the Cross Icon
-    removebtn.setAttribute("class", "todoremovebtn");
-    removebtn.textContent = "\u00d7";
+    removebtn.setAttribute("class", "todoremovebtn material-symbols-outlined");
+    removebtn.textContent = "close";
     li.appendChild(removebtn); // Add the cross icon to the LI tag
     li.setAttribute("class", "todolistitem");
     if (status === "completed") {

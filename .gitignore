@@ -1,0 +1,6 @@
+# Local tooling and build artifacts
+.zcode/
+dist/
+__pycache__/
+*.pyc
+.DS_Store

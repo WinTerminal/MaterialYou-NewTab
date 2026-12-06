@@ -239,12 +239,20 @@ document.addEventListener("DOMContentLoaded", function () {
                 favicon.src = `https://www.google.com/s2/favicons?domain=${new URL(node.url).hostname}&sz=48`;
                 favicon.classList.add("favicon");
                 favicon.onerror = () => {
-                    favicon.src = "./svgs/shortcuts_icons/offline.svg";
+                    const icon = document.createElement("span");
+                    icon.className = "material-symbols-outlined";
+                    icon.style.fontSize = "20px";
+                    icon.textContent = "cloud_off";
+                    favicon.replaceWith(icon);
                 };
 
                 // Create the delete button
                 let deleteButton = document.createElement("button");
-                deleteButton.textContent = "✖";
+                const deleteIcon = document.createElement("span");
+                deleteIcon.className = "material-symbols-outlined";
+                deleteIcon.style.fontSize = "18px";
+                deleteIcon.textContent = "close";
+                deleteButton.appendChild(deleteIcon);
                 deleteButton.classList.add("bookmark-delete-button");
 
                 deleteButton.addEventListener("click", function (event) {

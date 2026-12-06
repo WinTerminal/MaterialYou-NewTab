@@ -1,7 +1,7 @@
 <!-- Initialized : Sun 20 Aug 2023 03:41:08 PM IST -->
 <h1 align="center">
 
-<a href="https://xengshi.github.io/materialYouNewTab/"><img src="https://i.ibb.co/x11pGSs/icon-128.png" width="50"></a>
+<a href="https://winterminal.github.io/MaterialYou-NewTab/"><img src="https://i.ibb.co/x11pGSs/icon-128.png" width="50"></a>
 <br>
 Material You NewTab
 
@@ -14,11 +14,11 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 
 <div align="center">
 
-![License](https://img.shields.io/github/license/XengShi/materialYouNewTab)
-![Last Commit](https://img.shields.io/github/last-commit/XengShi/materialYouNewTab)
-![GitHub contributors](https://img.shields.io/github/contributors/XengShi/materialYouNewTab)
-![GitHub stars](https://img.shields.io/github/stars/XengShi/materialYouNewTab)
-![GitHub forks](https://img.shields.io/github/forks/XengShi/materialYouNewTab)
+![License](https://img.shields.io/github/license/WinTerminal/MaterialYou-NewTab)
+![Last Commit](https://img.shields.io/github/last-commit/WinTerminal/MaterialYou-NewTab)
+![GitHub contributors](https://img.shields.io/github/contributors/WinTerminal/MaterialYou-NewTab)
+![GitHub stars](https://img.shields.io/github/stars/WinTerminal/MaterialYou-NewTab)
+![GitHub forks](https://img.shields.io/github/forks/WinTerminal/MaterialYou-NewTab)
 
 </div>
 
@@ -37,7 +37,7 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 
 <img src="https://i.ibb.co/M1cJHcx/Material-You-New-Tab-Preview.jpg" alt="Screenshot 1" width="100%">
 
-#### 🔴 🟡 🟢 Test live: [https://xengshi.github.io/materialYouNewTab/](https://xengshi.github.io/materialYouNewTab/)
+#### 🔴 🟡 🟢 Test live: [https://winterminal.github.io/MaterialYou-NewTab/](https://winterminal.github.io/MaterialYou-NewTab/)
 
 ## ✨ Features
 
@@ -55,23 +55,25 @@ Material You NewTab is a versatile browser extension that personalizes your New 
     - **Clone the Repository**:
       Use the following command to clone the repository:
        ```bash
-       git clone https://github.com/XengShi/materialYouNewTab.git
+       git clone https://github.com/WinTerminal/MaterialYou-NewTab.git
        ```
 
     - Alternatively, download the latest version as a ZIP file by clicking below:
 
-      [![Download ZIP](https://img.shields.io/badge/Download-ZIP-blue.svg)](https://github.com/XengShi/materialYouNewTab/archive/refs/heads/main.zip)
+      [![Download ZIP](https://img.shields.io/badge/Download-ZIP-blue.svg)](https://github.com/WinTerminal/MaterialYou-NewTab/archive/refs/heads/main.zip)
 
     - You can also download the ZIP file by clicking on the Code button. On the repository page, look for a green button labeled **Code**. Click on the **Code** button, and in the dropdown menu, select **Download ZIP**.
 
 2. **Stable Release** (v3.0)
 
 <p align="center">
-    <a href="https://github.com/XengShi/materialYouNewTab/archive/refs/tags/v3.zip"><img src="https://img.shields.io/badge/GitHub-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=grey&color=blue" alt="Download from GitHub" height="47" /></a>
+    <a href="https://github.com/WinTerminal/MaterialYou-NewTab/archive/refs/tags/v3.zip"><img src="https://img.shields.io/badge/GitHub-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=grey&color=blue" alt="Download from GitHub" height="47" /></a>
     <a href="https://chromewebstore.google.com/detail/material-you-newtab/glloabhodjfmeoccmdngmhkpmdlakfbn"><img src="https://github.com/user-attachments/assets/20a6e44b-fd46-4e6c-8ea6-aad436035753" alt="Download from Chrome Web Store" height="48" /></a>
     <a href="https://addons.mozilla.org/en-US/firefox/addon/material-you-newtab/"><img src="https://github.com/user-attachments/assets/c0e99e6b-97cf-4af2-9737-099db7d3538b" alt="Download from Mozilla Add-ons" height="48" /></a>
     <!-- <a href="https://microsoftedge.microsoft.com/addons/detail/glloabhodjfmeoccmdngmhkpmdlakfbn"><img height="48" src="https://github.com/user-attachments/assets/204157eb-4cae-4c0e-b2cb-db514419fd9e" alt="Download from the Edge Add-ons" /></a> -->
 </p>
+
+> **Note:** The Chrome Web Store and Mozilla Add-ons links above point to the **upstream original** extension published by the original author. This fork is not published in those stores — to use this version, download the ZIP above and load it unpacked (see the installation guide below).
 
 ---
 
@@ -185,7 +187,7 @@ For a step-by-step walkthrough, watch this [installation guide video](https://yo
 | <img src='https://flagcdn.com/uz.svg' width=20> &nbsp; **Uzbek** - O'zbek                |  uz   | [Firdavs](https://github.com/Firdavs9512/)                                            |
 | <img src='https://flagcdn.com/vn.svg' width=20> &nbsp; **Vietnamese** - Tiếng Việt       |  vn   | [Diep](https://github.com/diepdo1810/), [Tuan](https://github.com/Tuan1-2-3)          |
 
-Check the [Translation Status Page](https://xengshi.github.io/materialYouNewTab/tools/languagesAnalysis.html) for an overview of completed languages and missing strings analysis.
+Check the [Translation Status Page](https://winterminal.github.io/MaterialYou-NewTab/tools/languagesAnalysis.html) for an overview of completed languages and missing strings analysis.
 
 ## 📖 Usage
 
@@ -261,17 +263,17 @@ Contributions are welcome! If you’d like to contribute:
 
 ## ❓ Issues and Support
 
-- If you encounter any issues or bugs, feel free to open an issue on [GitHub](https://github.com/XengShi/materialYouNewTab/issues).
+- If you encounter any issues or bugs, feel free to open an issue on [GitHub](https://github.com/WinTerminal/MaterialYou-NewTab/issues).
 - For general questions or support, you can contact the repository maintainers through the **Telegram group**: [Join here](https://t.me/+i-ekvlM7yoU1Yjc1).
 
 ## 🛡 Privacy Policy
 
-Material You NewTab respects your privacy. For more details, read our [Privacy Policy](https://xengshi.github.io/materialYouNewTab/privacy-policy.html).
+Material You NewTab respects your privacy. For more details, read our [Privacy Policy](https://winterminal.github.io/MaterialYou-NewTab/privacy-policy.html).
 
 ## 📜 License
 
 Copyright (C) 2023-2025 XengShi
 
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the [LICENSE](https://github.com/XengShi/materialYouNewTab/blob/main/LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the [LICENSE](https://github.com/WinTerminal/MaterialYou-NewTab/blob/main/LICENSE) file for details.
 
-[GitHub](https://github.com/XengShi) &nbsp; [Telegram](https://t.me/xengshi) &nbsp; [Email](mailto:xengshi@outlook.com)
+[GitHub](https://github.com/WinTerminal)

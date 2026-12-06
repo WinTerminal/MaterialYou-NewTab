@@ -617,16 +617,21 @@ body #bookmarkButton.bookmark-button.rotate {
 }
 
 .bookmark-search-container::after {
-	content: '';
-	background: url('./svgs/bookmarksSearch.svg') no-repeat center / contain;
+	content: 'search';
+	font-family: "Material Symbols Outlined";
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
+	color: var(--whitishColor-blue);
+	font-size: 18px;
 	width: 18px;
-    filter: invert(1);
-    height: 18px;
-    opacity: 0.5;
-    left: 9%;
-    top: calc(50% + 7px);
-    transform: translateY(-50%);
-    position: absolute;
+	height: 18px;
+	opacity: 0.5;
+	left: 9%;
+	top: calc(50% + 7px);
+	transform: translateY(-50%);
+	position: absolute;
+	line-height: 18px;
 }
 
 #bookmarkSearch {
@@ -1027,12 +1032,17 @@ body #bookmarkButton.bookmark-button.rotate {
 }
 
 .todolistitem::before{
-	content: '';
+	content: 'check_box_outline_blank';
+	font-family: "Material Symbols Outlined";
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
 	position: absolute;
 	height: 18px;
 	width: 18px;
-	border-radius: 50%;
-	background: url('./svgs/todo-check-stroke.svg') no-repeat center center / contain;
+	font-size: 18px;
+	line-height: 18px;
+	color: var(--whitishColor-blue);
 	top: 50%;
 	transform: translateY(-50%);
 	left: 8px;
@@ -1041,7 +1051,7 @@ body #bookmarkButton.bookmark-button.rotate {
 }
 
 .todolistitem.checked::before{
-	background-image: url('./svgs/todo-check-fill.svg');
+	content: 'check_box';
 }
 
 .todolistitem.checked{
@@ -1073,13 +1083,21 @@ body #bookmarkButton.bookmark-button.rotate {
 	color: var(--whitishColor-blue);
 }
 
-.todolistitem .todopinbtn {
-	right: 28px;
-	background: url('./svgs/todo-pin-stroke.svg') no-repeat center center / contain;
+.todolistitem .todopinbtn::before {
+	content: 'push_pin';
+	font-family: "Material Symbols Outlined";
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
+	font-size: inherit;
 }
 
-.todolistitem.pinned .todopinbtn {
-	background-image: url('./svgs/todo-pin-fill.svg');
+.todolistitem.pinned .todopinbtn::before {
+	font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 48;
+}
+
+.todolistitem .todopinbtn {
+	right: 28px;
 }
 
 .todolistitem:first-child {
@@ -1344,7 +1362,7 @@ body #bookmarkButton.bookmark-button.rotate {
 	justify-content: center;
 }
 
-.tilesContainer .tiles span {
+.tilesContainer .tiles > span:not(.material-symbols-outlined) {
 	position: absolute;
 	top: 0;
 	left: 46px;
@@ -1364,12 +1382,17 @@ body #bookmarkButton.bookmark-button.rotate {
 
 .humidityBar::after {
 	position: absolute;
-	content: "";
+	content: "water_drop";
+	font-family: "Material Symbols Outlined";
+	font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 48;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
+	color: var(--darkColor-blue);
+	font-size: 28px;
 	height: 100%;
 	width: 40px;
-	background-size: 66%;
-	background: var(--darkColor-blue) url("./svgs/humidity.svg") no-repeat center
-		center;
+	text-align: center;
+	line-height: 40px;
 	right: 0;
 	border-radius: 100%;
 }
@@ -1457,11 +1480,38 @@ body #bookmarkButton.bookmark-button.rotate {
 	color: var(--darkColor-blue);
 }
 
+.material-symbols-outlined {
+	font-family: "Material Symbols Outlined";
+	font-weight: normal;
+	font-style: normal;
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
+	user-select: none;
+	white-space: nowrap;
+	direction: ltr;
+	line-height: 1;
+}
+
+/* Shared font setup for icons rendered through pseudo-elements */
+.ms-icon-font {
+	font-family: "Material Symbols Outlined";
+	font-weight: normal;
+	font-style: normal;
+	font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
+	user-select: none;
+	white-space: nowrap;
+	line-height: 1;
+}
+
 #wIcon {
-	width: 80px;
-	height: 80px;
+	font-size: 80px;
+	line-height: 1;
 	margin-top: -11px;
 	margin-left: -30px;
+	color: var(--darkerColor-blue);
 }
 
 /* ------------End of Weather Pill------------- */
@@ -2614,11 +2664,17 @@ input:checked + .toggle:before {
 
 .colorsContainer input[type="radio"]:checked::after {
 	position: absolute;
-	content: "";
+	content: "check";
+	font-family: "Material Symbols Outlined";
+	font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 48;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
+	color: var(--whitishColor-blue);
 	width: 36px;
 	height: 36px;
-	background: url("./svgs/tick.svg") center center no-repeat;
-	background-size: 74%;
+	font-size: 30px;
+	line-height: 36px;
+	text-align: center;
 }
 
 .themingStuff .btn {
@@ -3247,8 +3303,7 @@ input:checked + .toggle:before {
 			font-size: 16vw;
 		}
 		#wIcon {
-			width: 25vw;
-			height: 25vw;
+			font-size: 25vw;
 			margin-top: -5vw;
 			margin-left: -13vw;
 		}

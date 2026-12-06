@@ -7,7 +7,12 @@
     "host_permissions": [
 		"https://www.google.com/complete/search*",
 		"https://duckduckgo.com/ac/*",
-		"https://search.brave.com/api/suggest*"
+		"https://search.brave.com/api/suggest*",
+		"https://api.bigdatacloud.net/data/reverse-geocode-client*",
+		"https://api.open-meteo.com/v1/forecast*",
+		"https://geocoding-api.open-meteo.com/v1/search*",
+		"https://api.weatherapi.com/v1/current.json*",
+		"https://ipinfo.io/json*"
 	],
     "icons": {
         "16": "icon16.png",
