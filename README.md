@@ -298,10 +298,21 @@ Microsoft Edge Add-ons has **free** publisher registration (unlike the Chrome We
   - `edge-promotional-1400x560.png` — large promotional tile (optional, 1400×560)
   - `screenshot-main-1280x800.png` — main screenshot
   - `screenshot-settings-1280x800.png` — settings screenshot
-- **Listing text** (suggested):
-  - *Name*: Material You NewTab
-  - *Summary*: A Material You-inspired new tab page with themes, weather, search, shortcuts, bookmarks, and a to-do list.
-  - *Description*: mention automatic browser-language detection, multi-provider weather (Open-Meteo / WeatherAPI) with region-aware selection, customizable themes including dark mode, voice search, and local wallpaper upload. Note that all data is stored locally in the browser.
+- **Listing text**:
+  - *Extension name*: Material You NewTab (read-only, taken from the manifest).
+  - *Description* (required, min 250 characters — paste as-is):
+
+    ```
+    Material You NewTab transforms your browser's new tab page into a clean, customizable Material You-inspired dashboard. It includes a clock and date, a personalized greeting, and live local weather with automatic city-name localization. The interface follows your browser language automatically, with an optional manual language selector covering 21 languages.
+
+    Search the web with Google, DuckDuckGo, Bing, Brave, or YouTube, with autocomplete suggestions and voice search. Weather data uses multiple providers with automatic, region-aware selection: free Open-Meteo (no API key needed) or WeatherAPI when you supply your own key, with automatic fallback if a provider fails.
+
+    Personalize your new tab with 12 color themes, a dark mode, a custom color picker, random or uploaded wallpapers, adaptive shortcut icons, and a fully customizable greeting. Manage shortcuts, view bookmarks in a sidebar, access AI tools and Google apps, and keep track of tasks with a built-in to-do list with pinning. Backup and restore your settings at any time.
+
+    All preferences are stored locally in your browser. There is no account, no login, no analytics, and no advertising.
+    ```
+
+  - *Search terms* (optional): `new tab, material you, weather, themes, dark mode, shortcuts, bookmarks, todo, voice search, wallpaper`
 - **Category** (required): pick the closest match from the dropdown in Partner Center — **Productivity** is the best fit for this extension. Microsoft does not publish the full list of category values in its docs; use whatever the **Properties** page dropdown offers.
 - **Website** (optional, on the Properties page): https://winterminal.github.io/MaterialYou-NewTab/
 - **Support contact detail** (optional): use the GitHub Issues URL — https://github.com/WinTerminal/MaterialYou-NewTab/issues (or your support email).
