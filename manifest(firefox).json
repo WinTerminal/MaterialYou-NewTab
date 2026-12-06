@@ -14,9 +14,14 @@
 		"https://api.weatherapi.com/v1/current.json*",
 		"https://ipinfo.io/json*"
 	],
-    "background": {
-        "scripts": ["background.js"],
-        "persistent": true
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "material-you-newtab@winterminal",
+            "strict_min_version": "140.0",
+            "data_collection_permissions": {
+                "required": ["locationInfo", "searchTerms"]
+            }
+        }
     },
     "icons": {
         "16": "icon16.png",
