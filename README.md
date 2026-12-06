@@ -41,10 +41,13 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 
 ## ✨ Features
 
-- **Customizable Themes**: Choose from a selection of themes to match your style.
+- **Customizable Themes**: Choose from 12 color themes, a dark mode, or a custom color picker (RGB / HSL / hex).
 - **Personalized Greeting**: Add a custom message or your name, so you're greeted each time you open a new tab.
-- **Integrated Search**: Search directly from the New Tab using your preferred search engine — Google, DuckDuckGo, Bing, Brave Search or YouTube.
-- **Browser Compatibility**: Supports major browsers like Chrome, Edge, Firefox, Brave, and Opera.
+- **Integrated Search**: Search directly from the New Tab using Google, DuckDuckGo, Bing, Brave Search, or YouTube — with autocomplete suggestions and voice search.
+- **Smart Weather**: Live weather from multiple providers with automatic, region-aware selection and automatic fallback. City names are localized to your interface language. No API key required for the default provider.
+- **Automatic Language**: The interface follows your browser language automatically on first launch; an **Auto** option re-detects it on every load, with 21 languages to choose from manually.
+- **Material Symbols Icons**: All non-brand icons use the Material Symbols font for a consistent Material You look.
+- **Browser Compatibility**: Works in Chromium-based browsers and Firefox.
 
 ## 📥 Installation Guide
 
@@ -80,7 +83,7 @@ Material You NewTab is a versatile browser extension that personalizes your New 
     <a href="https://addons.mozilla.org/en-US/firefox/addon/material-you-newtab/"><img src="https://github.com/user-attachments/assets/c0e99e6b-97cf-4af2-9737-099db7d3538b" alt="Download from Mozilla Add-ons" height="48" /></a>
 </p>
 
-> **About the store listings:** The **Chrome Web Store** and **Mozilla Add-ons** links elsewhere in this README point to the **upstream original** extension published by the original author — this fork is **not** published there (Chrome Web Store requires a one-time $5 developer fee). This fork is distributed free of charge via **GitHub Releases** (load unpacked) and is being submitted to the **Microsoft Edge Add-ons** store, which offers free publisher registration. Firefox users may also use the upstream store listing, or load this fork's MV2 package temporarily via `about:debugging`.
+> **About the store listings:** This fork is distributed free of charge via **GitHub Releases** (load unpacked). The **Microsoft Edge Add-ons** and **Mozilla Add-ons** submissions for this fork are **currently under review** — listing links will go live once approved. The **Chrome Web Store** link elsewhere in this README points to the upstream original: this fork is not published there because Chrome Web Store requires a one-time $5 developer fee. Until the store listings are live, use the GitHub Releases packages or load the unpacked folder manually.
 
 ---
 
@@ -91,7 +94,7 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 1. **From GitHub Releases (this fork)**:
 
    - Download the Chromium or Edge ZIP from [GitHub Releases](https://github.com/WinTerminal/MaterialYou-NewTab/releases), extract it, then follow the manual steps below.
-   - Once published, this fork will also be available in the [Microsoft Edge Add-ons store](https://microsoftedge.microsoft.com/addons/detail/material-you-newtab/0RDCK9R38M7X) (free, no developer fee; Store ID `0RDCK9R38M7X`). The Chrome Web Store listing linked elsewhere is the upstream original and requires a one-time $5 registration fee, so this fork is not published there.
+   - This fork's [Microsoft Edge Add-ons listing](https://microsoftedge.microsoft.com/addons/detail/material-you-newtab/0RDCK9R38M7X) (Store ID `0RDCK9R38M7X`) and Mozilla Add-ons listing are **currently under review** — use the GitHub Releases package in the meantime. The Chrome Web Store listing linked elsewhere is the upstream original and requires a one-time $5 registration fee, so this fork is not published there.
 
 2. **Manual Installation**:
 
@@ -205,8 +208,10 @@ Check the [Translation Status Page](https://winterminal.github.io/MaterialYou-Ne
    - Users can switch between these clock types in the **menu settings**, providing flexibility to choose their preferred style for displaying the current time.
 
 3. **Weather Information**:
-   - Displays real-time weather information for your location, including temperature, weather condition (like "Sunny"), humidity, and "Feels like" temperature.
-   - Users can set their location (like "Dhaka") to get accurate weather data. A visual icon represents the weather, and temperature is displayed in degrees Celsius by default. However, it can be switched to Fahrenheit in the menu settings.
+   - Displays real-time weather for your location: temperature, condition, humidity, and "Feels like" temperature, with a Material Symbols weather icon.
+   - Weather comes from **multiple providers with automatic, region-aware selection** — a free keyless provider (Open-Meteo) for users in China/by region, and WeatherAPI when you supply your own key elsewhere. If the preferred provider fails, it automatically falls back to the other. No API key is needed by default.
+   - The city name is localized to your interface language, and weather conditions are translated into all 21 languages.
+   - Set your location manually (city name in English or Chinese, or "latitude,longitude") or use GPS. Temperatures are in °C by default and can be switched to °F in the settings.
 
 4. **Search Bar**:
    - The search bar allows you to enter queries directly from the new tab page. This makes it quick and easy to start searching without switching to a different page or window.
@@ -253,8 +258,8 @@ Check the [Translation Status Page](https://winterminal.github.io/MaterialYou-Ne
     - This ensures seamless productivity for users who rely on Google services.
 
 14. **Language Selector**:
-    - A language selector is included in the menu settings, enabling users to choose their preferred language for the extension interface.
-    - This feature supports multilingual customization, enhancing accessibility for users worldwide.
+    - On first launch the interface automatically follows your browser language. The **Auto** option keeps re-detecting it on every load; you can also pick one of 21 languages manually.
+    - Weather conditions and city names follow the selected language, and temperatures/numbers are localized per locale.
 
 ## 🤝 Contributing
 
