@@ -64,16 +64,23 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 
     - You can also download the ZIP file by clicking on the Code button. On the repository page, look for a green button labeled **Code**. Click on the **Code** button, and in the dropdown menu, select **Download ZIP**.
 
-2. **Stable Release** (v3.0)
+2. **Pre-built extension packages** (v3.0.19)
+
+   Ready-to-load ZIPs are attached to the [GitHub Releases](https://github.com/WinTerminal/MaterialYou-NewTab/releases) page — no build step needed:
+
+   | Package | Browser | Manifest |
+   | --- | --- | --- |
+   | `material-you-newtab-chromium-v3.0.19.zip` | Chrome / Brave / Opera / Vivaldi | MV3 |
+   | `material-you-newtab-edge-v3.0.19.zip` | Microsoft Edge | MV3 |
+   | `material-you-newtab-firefox-v3.0.19.zip` | Firefox | MV2 |
 
 <p align="center">
-    <a href="https://github.com/WinTerminal/MaterialYou-NewTab/archive/refs/tags/v3.zip"><img src="https://img.shields.io/badge/GitHub-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=grey&color=blue" alt="Download from GitHub" height="47" /></a>
-    <a href="https://chromewebstore.google.com/detail/material-you-newtab/glloabhodjfmeoccmdngmhkpmdlakfbn"><img src="https://github.com/user-attachments/assets/20a6e44b-fd46-4e6c-8ea6-aad436035753" alt="Download from Chrome Web Store" height="48" /></a>
+    <a href="https://github.com/WinTerminal/MaterialYou-NewTab/releases"><img src="https://img.shields.io/badge/GitHub-Releases-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=grey&color=blue" alt="Download from GitHub Releases" height="47" /></a>
+    <a href="https://microsoftedge.microsoft.com/addons/"><img src="https://img.shields.io/badge/Edge-Add--ons-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Edge Add-ons ( publishing )" height="47" /></a>
     <a href="https://addons.mozilla.org/en-US/firefox/addon/material-you-newtab/"><img src="https://github.com/user-attachments/assets/c0e99e6b-97cf-4af2-9737-099db7d3538b" alt="Download from Mozilla Add-ons" height="48" /></a>
-    <!-- <a href="https://microsoftedge.microsoft.com/addons/detail/glloabhodjfmeoccmdngmhkpmdlakfbn"><img height="48" src="https://github.com/user-attachments/assets/204157eb-4cae-4c0e-b2cb-db514419fd9e" alt="Download from the Edge Add-ons" /></a> -->
 </p>
 
-> **Note:** The Chrome Web Store and Mozilla Add-ons links above point to the **upstream original** extension published by the original author. This fork is not published in those stores — to use this version, download the ZIP above and load it unpacked (see the installation guide below).
+> **About the store listings:** The **Chrome Web Store** and **Mozilla Add-ons** links elsewhere in this README point to the **upstream original** extension published by the original author — this fork is **not** published there (Chrome Web Store requires a one-time $5 developer fee). This fork is distributed free of charge via **GitHub Releases** (load unpacked) and is being submitted to the **Microsoft Edge Add-ons** store, which offers free publisher registration. Firefox users may also use the upstream store listing, or load this fork's MV2 package temporarily via `about:debugging`.
 
 ---
 
@@ -81,11 +88,10 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 
 #### ![Chromium](https://img.icons8.com/?size=20&id=104996&format=png&color=000000) Chromium-Based Browsers
 
-1. **Install from Chrome Web Store**:
+1. **From GitHub Releases (this fork)**:
 
-   - [Chrome Web Store link](https://chromewebstore.google.com/detail/material-you-newtab/glloabhodjfmeoccmdngmhkpmdlakfbn)
-
-   **Or** follow the manual steps below:
+   - Download the Chromium or Edge ZIP from [GitHub Releases](https://github.com/WinTerminal/MaterialYou-NewTab/releases), extract it, then follow the manual steps below.
+   - Once published, this fork will also be available in the [Microsoft Edge Add-ons store](https://microsoftedge.microsoft.com/addons/) (free, no developer fee). The Chrome Web Store listing linked elsewhere is the upstream original and requires a one-time $5 registration fee, so this fork is not published there.
 
 2. **Manual Installation**:
 
@@ -277,3 +283,25 @@ Copyright (C) 2023-2025 XengShi
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the [LICENSE](https://github.com/WinTerminal/MaterialYou-NewTab/blob/main/LICENSE) file for details.
 
 [GitHub](https://github.com/WinTerminal)
+
+---
+
+## 🪟 Publishing to Microsoft Edge Add-ons (maintainers)
+
+Microsoft Edge Add-ons has **free** publisher registration (unlike the Chrome Web Store's one-time $5 fee), so this fork is distributed there. Submission checklist:
+
+- **Publisher account**: register for free at [Microsoft Partner Center](https://partner.microsoft.com/en-us/dashboard/microsoftedge/overview).
+- **Package**: upload `material-you-newtab-edge-v3.0.19.zip` from [GitHub Releases](https://github.com/WinTerminal/MaterialYou-NewTab/releases) (Manifest V3, root `manifest.json`).
+- **Store assets** (in `store-assets/` in this repo):
+  - `icon-128.png` — 128×128 icon
+  - `edge-promotional-440x280.png` — small promotional tile (440×280, required)
+  - `edge-promotional-920x680.png` — large promotional tile (optional)
+  - `screenshot-main-1280x800.png` — main screenshot
+  - `screenshot-settings-1280x800.png` — settings screenshot
+- **Listing text** (suggested):
+  - *Name*: Material You NewTab
+  - *Summary*: A Material You-inspired new tab page with themes, weather, search, shortcuts, bookmarks, and a to-do list.
+  - *Description*: mention automatic browser-language detection, multi-provider weather (Open-Meteo / WeatherAPI) with region-aware selection, customizable themes including dark mode, voice search, and local wallpaper upload. Note that all data is stored locally in the browser.
+- **Category**: Productivity / New Tab.
+- **Privacy policy URL**: https://winterminal.github.io/MaterialYou-NewTab/privacy-policy.html
+- After approval, replace the Edge button URL in the Download section above with the real listing URL.
