@@ -76,7 +76,7 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 
 <p align="center">
     <a href="https://github.com/WinTerminal/MaterialYou-NewTab/releases"><img src="https://img.shields.io/badge/GitHub-Releases-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=grey&color=blue" alt="Download from GitHub Releases" height="47" /></a>
-    <a href="https://microsoftedge.microsoft.com/addons/"><img src="https://img.shields.io/badge/Edge-Add--ons-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Edge Add-ons ( publishing )" height="47" /></a>
+    <a href="https://microsoftedge.microsoft.com/addons/detail/material-you-newtab/0RDCK9R38M7X"><img src="https://img.shields.io/badge/Edge-Add--ons-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Download from Edge Add-ons" height="47" /></a>
     <a href="https://addons.mozilla.org/en-US/firefox/addon/material-you-newtab/"><img src="https://github.com/user-attachments/assets/c0e99e6b-97cf-4af2-9737-099db7d3538b" alt="Download from Mozilla Add-ons" height="48" /></a>
 </p>
 
@@ -91,7 +91,7 @@ Material You NewTab is a versatile browser extension that personalizes your New 
 1. **From GitHub Releases (this fork)**:
 
    - Download the Chromium or Edge ZIP from [GitHub Releases](https://github.com/WinTerminal/MaterialYou-NewTab/releases), extract it, then follow the manual steps below.
-   - Once published, this fork will also be available in the [Microsoft Edge Add-ons store](https://microsoftedge.microsoft.com/addons/) (free, no developer fee). The Chrome Web Store listing linked elsewhere is the upstream original and requires a one-time $5 registration fee, so this fork is not published there.
+   - Once published, this fork will also be available in the [Microsoft Edge Add-ons store](https://microsoftedge.microsoft.com/addons/detail/material-you-newtab/0RDCK9R38M7X) (free, no developer fee; Store ID `0RDCK9R38M7X`). The Chrome Web Store listing linked elsewhere is the upstream original and requires a one-time $5 registration fee, so this fork is not published there.
 
 2. **Manual Installation**:
 
@@ -317,4 +317,4 @@ Microsoft Edge Add-ons has **free** publisher registration (unlike the Chrome We
 - **Website** (optional, on the Properties page): https://winterminal.github.io/MaterialYou-NewTab/
 - **Support contact detail** (optional): use the GitHub Issues URL — https://github.com/WinTerminal/MaterialYou-NewTab/issues (or your support email).
 - **Privacy policy URL**: https://winterminal.github.io/MaterialYou-NewTab/privacy-policy.html
-- After approval, replace the Edge button URL in the Download section above with the real listing URL.
+- Store ID: `0RDCK9R38M7X` — the Edge button in the Download section links to the live listing.
